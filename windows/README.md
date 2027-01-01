@@ -1,0 +1,1 @@
+This folder holds the WebView2 host and MSIX build script for Moza Multiplying Fractions. The manifest identity is aligned to the reserved identity MozaCreator.MozaMultiplyingFractions (Moza Multiplying Fractions). Build with .github/workflows/build-msix.yml (workflow_dispatch) on a Windows runner.
